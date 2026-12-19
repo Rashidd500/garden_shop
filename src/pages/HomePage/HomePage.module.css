@@ -1,0 +1,12 @@
+.heroWrap { padding-top: 24px; }
+.categoryGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.couponWrap { margin: 4px 0; }
+.greenNote { display: grid; grid-template-columns: 1fr .85fr; align-items: center; gap: 30px; min-height: 270px; overflow: hidden; border-radius: 8px; background: #edf5e9; }
+.greenNote > div:first-child { padding: 32px 0 32px 40px; }
+.greenNote span { color: #699760; font-size: 10px; font-weight: 800; letter-spacing: .18em; }
+.greenNote h2 { margin: 10px 0; color: #244e29; font: 800 29px/1.15 'Manrope',sans-serif; letter-spacing: -.04em; }
+.greenNote p { max-width: 410px; margin: 0 0 18px; color: #63725f; font-size: 13px; line-height: 1.65; }
+.greenNote .button { min-height: 42px; font-size: 12px; }
+.noteImage { align-self: stretch; min-height: 270px; }
+.noteImage img { width: 100%; height: 100%; object-fit: cover; clip-path: ellipse(88% 100% at 90% 50%); }
+@media (max-width: 760px) { .categoryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .greenNote { grid-template-columns: 1fr; gap: 0; } .greenNote > div:first-child { padding: 28px 24px 20px; } .noteImage { min-height: 180px; } .noteImage img { clip-path: none; max-height: 220px; } }

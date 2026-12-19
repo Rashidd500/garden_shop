@@ -1,0 +1,5 @@
+.breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 0 0 22px; color: #8a9289; font-size: 13px; }
+.breadcrumbs a:hover { color: #2f7d32; }
+.breadcrumbs span { display: inline-flex; gap: 9px; }
+.breadcrumbs i { color: #c1c8bf; font-style: normal; }
+.breadcrumbs strong { color: #343c34; font-weight: 600; }

@@ -1,0 +1,43 @@
+.header { position: relative; z-index: 20; background: #fff; }
+.topline { background: #f3f7f1; color: #788276; font-size: 12px; }
+.topline > div { min-height: 34px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.topline > div > div { display: flex; gap: 24px; align-items: center; }
+.topline a { color: #2f7d32; font-weight: 700; }
+.mainRow { min-height: 82px; display: flex; align-items: center; gap: 34px; }
+.logo { flex: 0 0 175px; display: flex; align-items: center; gap: 8px; color: #254b29; font: 800 24px/.86 'Manrope', sans-serif; letter-spacing: -.06em; }
+.logo > span:last-child { position: relative; }
+.logo > span:last-child > span { color: #68a747; }
+.logo small { display: block; margin-top: 6px; color: #93a28e; font: 700 8px 'DM Sans',sans-serif; letter-spacing: .22em; }
+.logoMark { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #eaf5e8; color: #2f7d32; }
+.search { height: 44px; flex: 1; display: flex; align-items: center; gap: 10px; padding-left: 13px; border: 1px solid #e3e9e0; border-radius: 5px; color: #8d968a; }
+.search input { width: 100%; min-width: 0; border: 0; outline: 0; color: #293229; background: transparent; font-size: 13px; }
+.search button { align-self: stretch; margin: 3px; padding: 0 18px; border: 0; border-radius: 3px; background: #2f7d32; color: #fff; font-size: 12px; font-weight: 700; }
+.search button:hover { background: #1d5e25; }
+.cartLink { display: flex; align-items: center; gap: 10px; color: #2d372d; font-size: 13px; font-weight: 700; }
+.cartIcon { position: relative; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #eff6ed; color: #2f7d32; }
+.cartIcon b { position: absolute; top: -4px; right: -5px; display: grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 20px; background: #e55039; color: #fff; font-size: 10px; }
+.nav { border-top: 1px solid #f0f2ed; border-bottom: 1px solid #e9eee6; }
+.nav > div { display: flex; align-items: center; gap: 36px; min-height: 48px; }
+.nav a { position: relative; display: flex; align-items: center; min-height: 48px; color: #566052; font-size: 13px; font-weight: 600; transition: color .2s; }
+.nav a:hover, .nav a.active { color: #2f7d32; }
+.nav a.active::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: #2f7d32; content: ''; }
+.menuButton { display: none; border: 0; background: transparent; color: #2f7d32; }
+@media (max-width: 720px) {
+  .topline > div { min-height: 30px; }
+  .topline > div > span { display: none; }
+  .topline > div > div { width: 100%; justify-content: space-between; }
+  .mainRow { min-height: 70px; gap: 14px; }
+  .logo { flex-basis: auto; font-size: 21px; }
+  .logoMark { width: 36px; height: 36px; }
+  .search { height: 40px; }
+  .search button { padding: 0 10px; }
+  .cartLink > span:last-child { display: none; }
+  .cartIcon { width: 35px; height: 35px; }
+  .menuButton { display: grid; place-items: center; padding: 5px; }
+  .nav { display: none; }
+  .navOpen { display: block; position: absolute; top: 100%; right: 0; left: 0; background: #fff; box-shadow: var(--shadow); }
+  .nav > div { align-items: stretch; flex-direction: column; gap: 0; padding: 6px 0; }
+  .nav a { min-height: 42px; border-bottom: 1px solid #f0f2ed; }
+  .nav a.active::after { display: none; }
+}
+@media (max-width: 470px) { .mainRow { gap: 9px; } .logo { gap: 5px; font-size: 18px; } .logo small { font-size: 7px; } .logoMark { width: 31px; height: 31px; } .search { margin-left: auto; flex: 0 1 155px; } .search button { display: none; } .search input { font-size: 11px; } }

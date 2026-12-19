@@ -1,0 +1,14 @@
+.banner { display: grid; grid-template-columns: 1fr .8fr; gap: 30px; align-items: center; padding: 30px 38px; border-radius: 8px; background: #2f7d32; color: #fff; }
+.copy > span { color: #c4dfb8; font-size: 10px; font-weight: 800; letter-spacing: .18em; }
+.copy h2 { margin: 12px 0; font: 800 clamp(29px, 3.5vw, 40px)/1.12 'Manrope',sans-serif; letter-spacing: -.045em; }
+.copy p { max-width: 390px; margin: 0; color: #dcebd8; font-size: 13px; line-height: 1.6; }
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; }
+.form label { display: block; color: #e3f0e0; font-size: 11px; }
+.form input { display: block; margin-top: 5px; font-size: 12px; }
+.form button { align-self: end; min-height: 45px; background: #fff; color: #286b2c; font-size: 12px; }
+.form button:hover { background: #e8f3e5; }
+.form > small, .success, .error { grid-column: 1 / -1; margin: 0; color: #d2e5cf; font-size: 10px; }
+.form .success { color: #fff; font-size: 12px; font-weight: 700; }
+.form .error { color: #ffe0dc; font-size: 12px; }
+@media (max-width: 740px) { .banner { grid-template-columns: 1fr; padding: 26px 22px; gap: 20px; } }
+@media (max-width: 480px) { .form { grid-template-columns: 1fr; } .form > small, .success, .error { grid-column: auto; } }

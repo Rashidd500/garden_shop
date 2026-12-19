@@ -1,0 +1,15 @@
+.hero { position: relative; display: grid; grid-template-columns: 1fr .9fr; align-items: center; min-height: 360px; overflow: hidden; border-radius: 8px; background: #28652f; color: #fff; }
+.hero::before { position: absolute; right: 39%; top: -110px; width: 370px; height: 540px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; content: ''; transform: rotate(34deg); }
+.content { position: relative; z-index: 1; padding: 44px 0 40px 54px; }
+.eyebrow { color: #b7d9a8; font-size: 10px; font-weight: 800; letter-spacing: .2em; }
+.content h1 { margin: 15px 0 14px; font: 800 clamp(32px, 4vw, 48px)/1.08 'Manrope',sans-serif; letter-spacing: -.05em; }
+.content h1 em { color: #c9e6ac; font-style: normal; }
+.content p { max-width: 410px; margin: 0 0 22px; color: #e2eee0; font-size: 14px; line-height: 1.65; }
+.content .button { min-height: 44px; padding: 0 19px; }
+.note { display: flex; align-items: center; gap: 8px; margin-top: 25px; color: #c4d7c0; font-size: 11px; }
+.note i { width: 6px; height: 6px; border-radius: 50%; background: #a9d77d; box-shadow: 0 0 0 5px rgba(169,215,125,.15); }
+.visual { position: relative; min-height: 360px; display: flex; align-items: center; justify-content: center; }
+.visualCard { width: 75%; height: 285px; overflow: hidden; border: 7px solid rgba(255,255,255,.18); border-radius: 48% 48% 9px 9px; transform: rotate(4deg); box-shadow: 0 22px 40px rgba(10,38,12,.25); }
+.visualCard img { width: 100%; height: 100%; object-fit: cover; }
+.roundText { position: absolute; right: 4%; bottom: 29px; display: grid; place-items: center; width: 88px; height: 88px; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: #e3edcc; color: #2c6e31; font: 800 13px/1.2 'Manrope',sans-serif; text-align: center; transform: rotate(-12deg); }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .content { padding: 36px 28px 20px; } .visual { min-height: 220px; } .visualCard { width: 65%; height: 190px; } .roundText { bottom: 16px; right: 12%; width: 72px; height: 72px; font-size: 11px; } }

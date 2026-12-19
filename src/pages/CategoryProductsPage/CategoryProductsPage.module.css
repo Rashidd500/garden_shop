@@ -1,0 +1,4 @@
+.top { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
+.top > div { flex: 1; }
+.top > a { margin-top: 8px; white-space: nowrap; }
+@media (max-width: 600px) { .top { flex-direction: column; gap: 0; } }
